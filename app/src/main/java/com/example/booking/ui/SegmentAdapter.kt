@@ -7,7 +7,6 @@ import android.widget.TextView
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
-import com.example.booking.R
 import com.example.booking.model.Segment
 
 class SegmentAdapter : ListAdapter<Segment, SegmentAdapter.SegmentViewHolder>(DiffCallback()) {
